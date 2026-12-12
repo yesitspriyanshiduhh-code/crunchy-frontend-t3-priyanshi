@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pink Bakery Recipe Finder</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Pink Bakery</a>
+      <nav aria-label="Main navigation">
+        <a href="#recipes">Recipes</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Something lovely is baking</p>
+        <h1 id="page-title">Find your next favorite recipe.</h1>
+        <p>Search a collection of recipes and save the ones you love.</p>
+      </section>
+
+      <section id="recipes" class="recipe-section" aria-labelledby="recipes-title">
+        <h2 id="recipes-title">Recipe collection</h2>
+
+        <form id="search-form">
+          <label for="search-input">Search recipes by name</label>
+          <div class="search-controls">
+            <input id="search-input" name="search" type="search">
+            <button type="submit">Search</button>
+            <button id="clear-search" type="button">Clear</button>
+          </div>
+        </form>
+
+        <p id="status-message" role="status" aria-live="polite">Recipes will appear here.</p>
+        <ul id="recipe-list" class="recipe-list"></ul>
+      </section>
+
+      <section id="favorites" class="favorites-section" aria-labelledby="favorites-title">
+        <h2 id="favorites-title">Saved favorites</h2>
+        <p id="favorites-message" role="status" aria-live="polite">No favorites saved yet.</p>
+        <ul id="favorites-list" class="recipe-list"></ul>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Send us a note</h2>
+        <p>This demo form checks your details in the browser; it doesn’t send them anywhere.</p>
+
+        <form id="contact-form" novalidate>
+          <p class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" aria-describedby="name-error">
+            <span id="name-error" class="field-error"></span>
+          </p>
+
+          <p class="form-field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" aria-describedby="email-error">
+            <span id="email-error" class="field-error"></span>
+          </p>
+
+          <p class="form-field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="4" aria-describedby="message-error"></textarea>
+            <span id="message-error" class="field-error"></span>
+          </p>
+
+          <button type="submit">Check message</button>
+          <p id="form-result" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Pink Bakery</p>
+    </footer>
+  </body>
+</html>
